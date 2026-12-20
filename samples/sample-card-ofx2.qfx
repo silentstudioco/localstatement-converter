@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?OFX OFXHEADER="200" VERSION="202" SECURITY="NONE" OLDFILEUID="NONE" NEWFILEUID="NONE"?>
+<OFX>
+  <SIGNONMSGSRSV1>
+    <SONRS>
+      <STATUS><CODE>0</CODE><SEVERITY>INFO</SEVERITY></STATUS>
+      <DTSERVER>20261218193000</DTSERVER>
+      <LANGUAGE>ENG</LANGUAGE>
+      <FI><ORG>Continental Commercial Card</ORG><FID>2040</FID></FI>
+    </SONRS>
+  </SIGNONMSGSRSV1>
+  <CREDITCARDMSGSRSV1>
+    <CCSTMTTRNRS>
+      <TRNUID>QFX-CC-2026-12</TRNUID>
+      <STATUS><CODE>0</CODE><SEVERITY>INFO</SEVERITY></STATUS>
+      <CCSTMTRS>
+        <CURDEF>EUR</CURDEF>
+        <CCACCTFROM><ACCTID>CC-4921-8800</ACCTID></CCACCTFROM>
+        <BANKTRANLIST>
+          <DTSTART>20261201000000</DTSTART>
+          <DTEND>20261218235959</DTEND>
+          <STMTTRN>
+            <TRNTYPE>CREDIT</TRNTYPE>
+            <DTPOSTED>20261203080000</DTPOSTED>
+            <TRNAMT>200.00</TRNAMT>
+            <FITID>QFX-FIT-20261203-01</FITID>
+            <REFNUM>PMT-1203</REFNUM>
+            <NAME>Card Settlement Transfer</NAME>
+            <MEMO>Monthly corporate card repayment</MEMO>
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>DEBIT</TRNTYPE>
+            <DTPOSTED>20261208141500</DTPOSTED>
+            <TRNAMT>-310.50</TRNAMT>
+            <FITID>QFX-FIT-20261208-02</FITID>
+            <REFNUM>INV-8831</REFNUM>
+            <NAME>Nordic Fiber Network</NAME>
+            <MEMO>Dedicated business fiber line</MEMO>
+          </STMTTRN>
+          <STMTTRN>
+            <TRNTYPE>DEBIT</TRNTYPE>
+            <DTPOSTED>20261214112000</DTPOSTED>
+            <TRNAMT>-85.30</TRNAMT>
+            <FITID>QFX-FIT-20261214-03</FITID>
+            <NAME>City Stationery Supply</NAME>
+            <MEMO>Archive binders and A4 paper</MEMO>
+          </STMTTRN>
+        </BANKTRANLIST>
+        <LEDGERBAL>
+          <BALAMT>-615.80</BALAMT>
+          <DTASOF>20261218235959</DTASOF>
+        </LEDGERBAL>
+        <BALLIST>
+          <BAL>
+            <NAME>OPENING</NAME>
+            <DESC>Opening Card Balance</DESC>
+            <BALTYPE>DOLLAR</BALTYPE>
+            <VALUE>-420.00</VALUE>
+          </BAL>
+        </BALLIST>
+      </CCSTMTRS>
+    </CCSTMTTRNRS>
+  </CREDITCARDMSGSRSV1>
+</OFX>

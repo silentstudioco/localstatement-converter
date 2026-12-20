@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>CAMT.053 in Excel (.xlsx), DATEV &amp; CSV konvertieren - 100% Lokal im Browser</title>
+  <meta name="description" content="Konvertieren Sie ISO 20022 camt.053.001.02 und camt.053.001.08 Kontoauszuege lokal im Browser in Excel oder DATEV EXTF / Lexoffice CSV ohne Datei-Upload.">
+  <link rel="canonical" href="https://silentstudioco.github.io/localstatement-converter/camt-053-in-csv-konvertieren/">
+  <link rel="alternate" hreflang="x-default" href="https://silentstudioco.github.io/localstatement-converter/">
+  <link rel="alternate" hreflang="en" href="https://silentstudioco.github.io/localstatement-converter/">
+  <link rel="alternate" hreflang="de" href="https://silentstudioco.github.io/localstatement-converter/camt-053-in-csv-konvertieren/">
+  <link rel="alternate" hreflang="lt" href="https://silentstudioco.github.io/localstatement-converter/camt-053-banko-israsas-i-excel/">
+  <link rel="alternate" hreflang="pl" href="https://silentstudioco.github.io/localstatement-converter/ksef-xml-wizualizacja-pdf-excel/">
+  <link rel="alternate" hreflang="fr" href="https://silentstudioco.github.io/localstatement-converter/factur-x-xml-pdf-convertisseur-excel/">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/web/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/web/icon-180.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LocalStatement &amp; E-Invoice Converter">
+  <meta property="og:title" content="CAMT.053 in Excel (.xlsx), DATEV &amp; CSV konvertieren - 100% Lokal im Browser">
+  <meta property="og:description" content="Konvertieren Sie ISO 20022 camt.053.001.02 und camt.053.001.08 Kontoauszuege lokal im Browser in Excel oder DATEV EXTF / Lexoffice CSV ohne Datei-Upload.">
+  <meta property="og:url" content="https://silentstudioco.github.io/localstatement-converter/camt-053-in-csv-konvertieren/">
+  <meta property="og:image" content="https://silentstudioco.github.io/localstatement-converter/assets/web/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CAMT.053 in Excel (.xlsx), DATEV &amp; CSV konvertieren - 100% Lokal im Browser">
+  <meta name="twitter:description" content="Konvertieren Sie ISO 20022 camt.053.001.02 und camt.053.001.08 Kontoauszuege lokal im Browser in Excel oder DATEV EXTF / Lexoffice CSV ohne Datei-Upload.">
+  <meta name="twitter:image" content="https://silentstudioco.github.io/localstatement-converter/assets/web/og-cover.png">
+  <link rel="stylesheet" href="../assets/web/styles.css">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"CAMT.053 in Excel (.xlsx), DATEV & CSV konvertieren - 100% Lokal im Browser","url":"https://silentstudioco.github.io/localstatement-converter/camt-053-in-csv-konvertieren/","inLanguage":"de","image":"https://silentstudioco.github.io/localstatement-converter/assets/web/og-cover.png","description":"Konvertieren Sie ISO 20022 camt.053.001.02 und camt.053.001.08 Kontoauszuege lokal im Browser in Excel oder DATEV EXTF / Lexoffice CSV ohne Datei-Upload.","applicationCategory":"BusinessApplication","operatingSystem":"All (100% In-Browser Web Worker)","featureList":["ISO 20022 CAMT.053.001.02 & 001.08 to Excel (.xlsx) and CSV","SWIFT MT940 (.sta), OFX 1.x SGML / OFX 2.x XML (.ofx/.qfx), and QIF (.qif) bank & card statements","EN 16931 XRechnung, Peppol BIS 3.0 UBL 2.1, ZUGFeRD / Factur-X PDF/A-3 & Polish KSeF FA(2)/FA(3)","Exact BigInt cent and micro-unit reconciliation with CSV/XLSX formula-injection shield","DATEV Buchungsstapel EXTF v700 (SKR03), Lexoffice, and Rivile / Finvalda presets"],"author":{"@type":"Organization","name":"Silent Software","email":"silentstudiopress@gmail.com"},"offers":[{"@type":"Offer","name":"Free Single-File Converter","price":"0.00","priceCurrency":"EUR"},{"@type":"Offer","name":"Lifetime Batch PRO Key (Up to 250 files, ZIP & DATEV/Lexoffice/Rivile)","price":"24","priceCurrency":"EUR","url":"https://payhip.com/b/4bdcu"}]},{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"de","mainEntity":[{"@type":"Question","name":"Werden meine Kontoauszuege auf einen Server hochgeladen?","acceptedAnswer":{"@type":"Answer","text":"Nein. Die Verarbeitung laeuft vollstaendig lokal im Browser mit aktiver CSP-Regel connect-src 'none'. Es finden keinerlei Server-Uploads oder Netzwerkanfragen statt."}},{"@type":"Question","name":"Welche CAMT.053-Versionen und Pruefregeln werden unterstuetzt?","acceptedAnswer":{"@type":"Answer","text":"Unterstuetzt camt.053.001.02 und camt.053.001.08. Die BigInt-Saldenpruefung kontrolliert exakt, ob Anfangssaldo plus alle gebuchten Ntry-Umsaetze den Schlusssaldo CLBD ergeben."}},{"@type":"Question","name":"Was unterscheidet die Gratis-Version von EUR 24 Lifetime Batch PRO?","acceptedAnswer":{"@type":"Answer","text":"Die kostenlose Version konvertiert 1 Datei pro Durchlauf inkl. voller Saldenpruefung. EUR 24 Lifetime Batch PRO (Einmalzahlung) verarbeitet bis zu 250 Dateien oder .zip-Archive gleichzeitig und schaltet DATEV EXTF v700 sowie Lexoffice frei."}}]}]</script>
+</head>
+<body data-default-sample="camt053_v02">
+  <div class="container">
+    <header class="topbar">
+      <div class="toolbar-group">
+        <a class="brand" href="../">LocalStatement &amp; E-Invoice Converter</a>
+        <span class="privacy-pill">100% Local In-Browser - Zero Server Uploads</span>
+        <span id="pro-pill" class="pro-pill">PRO UNLOCKED</span>
+      </div>
+      <div class="topbar-controls">
+        <select id="lang-select" aria-label="Interface language">
+          <option value="en">EN</option>
+          <option value="de">DE</option>
+          <option value="lt">LT</option>
+          <option value="pl">PL</option>
+          <option value="fr">FR</option>
+        </select>
+        <button id="btn-pro-toggle" type="button" class="btn-pro">Batch PRO License</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1>CAMT.053 XML Kontoauszug lokal in Excel, DATEV &amp; CSV umwandeln</h1>
+      <p>Konvertieren Sie ISO 20022 camt.053.001.02 und camt.053.001.08 Kontoauszuege lokal im Browser in Excel oder DATEV EXTF / Lexoffice CSV ohne Datei-Upload.</p>
+    </section>
+
+    <section class="sample-downloads" aria-labelledby="camt-month-end-title">
+      <h2 id="camt-month-end-title">CAMT.053 zum Monatsabschluss</h2>
+      <p>Excel-Arbeitsmappe mit Buchungen und einer Saldenkontrolle pro Auszug. Ihre Dateien bleiben im Browser. Unterstuetzt werden camt.053.001.02 und camt.053.001.08.</p>
+      <p><strong>Kostenlos:</strong> Eine XML-Datei pro Durchlauf als XLSX oder CSV exportieren. Das kostenlose Beispiel ist unten bereits geladen.</p>
+      <p><strong>Batch PRO:</strong> Bis zu 250 Dateien pro Durchlauf (auch als ZIP) in einer Arbeitsmappe zusammenfassen. DATEV- und Lexoffice-Exportvorlagen sind enthalten; die Kompatibilitaet mit Ihrem Import vorab pruefen.</p>
+      <div class="sample-link-list">
+        <a href="../samples/sample-sepa-camt053-v02.xml" download>Beispiel-XML (.001.02)</a>
+        <a href="../samples/sample-sepa-camt053-v08.xml" download>Beispiel-XML (.001.08)</a>
+      </div>
+      <div class="toolbar-group">
+        <button id="btn-camt-batch-demo" type="button">Excel aus beiden Beispieldateien herunterladen</button>
+        <a class="btn-link btn-primary" href="https://payhip.com/b/4bdcu" rel="noreferrer">Batch PRO kaufen (24 EUR einmalig)</a>
+      </div>
+      <p id="camt-batch-demo-status" role="status"></p>
+    </section>
+
+    <section id="pro-drawer" class="pro-drawer" aria-label="PRO license activation">
+      <strong id="pro-drawer-title">Unlock Batch PRO (Lifetime Key - EUR 24 one-time)</strong>
+      <p id="pro-drawer-desc">Convert up to 250 CAMT.053 / MT940 statements or XRechnung / Peppol / ZUGFeRD e-invoices (including multi-month .zip archives) into one reconciled Excel (.xlsx) workbook + unlock DATEV EXTF v700, Lexoffice, Rivile, and custom column presets. Verified 100% locally via offline WebCrypto signature.</p>
+      <div class="toolbar-group">
+        <a id="pro-checkout-link" class="btn-link btn-primary" href="https://payhip.com/b/4bdcu" target="_blank" rel="noopener noreferrer">Get Lifetime PRO Key (EUR 24)</a>
+      </div>
+      <form id="pro-form" class="pro-form">
+        <input id="pro-key-input" type="text" placeholder="SILENTP1...." autocomplete="off" aria-label="PRO license key">
+        <button id="pro-verify-btn" type="submit">Verify License</button>
+      </form>
+      <div id="pro-status-text" class="disclaimer"></div>
+    </section>
+
+    <main class="workspace-grid">
+      <div class="card">
+        <div id="dropzone" class="dropzone">
+          <p id="drop-prompt">Drop CAMT.053 / MT940 / OFX / QIF Statements, XRechnung / Peppol / ZUGFeRD E-Invoices (.xml, .pdf, .sta, .ofx, .qfx, .qif), or PRO Batch (.zip)</p>
+          <input id="file-input" type="file" multiple accept=".xml,.sta,.mt940,.940,.ofx,.qfx,.qif,.txt,.pdf,.zip">
+          <button id="btn-select-files" type="button" class="btn-primary">Select Statement or E-Invoice File(s)</button>
+          <div class="sample-bar">
+            <span id="try-sample-label">Or test instantly in-browser:</span>
+            <button type="button" data-sample="camt053_v08">CAMT.053.001.08</button>
+            <button type="button" data-sample="camt053_v02">CAMT.053.001.02</button>
+            <button type="button" data-sample="mt940_sepa">SWIFT MT940 (.sta)</button>
+            <button type="button" data-sample="ofx_sgml">OFX Bank (.ofx)</button>
+            <button type="button" data-sample="qfx_xml">QFX Card (.qfx)</button>
+            <button type="button" data-sample="qif_bank">QIF Ledger (.qif)</button>
+            <button type="button" data-sample="xrechnung_ubl">XRechnung / Peppol UBL</button>
+            <button type="button" data-sample="zugferd_cii">ZUGFeRD / Factur-X CII</button>
+            <button type="button" data-sample="ksef_fa2">Polish KSeF FA(2)</button>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="toolbar-group">
+            <label id="template-label" for="template-select">Export Preset:</label>
+            <select id="template-select">
+              <option value="STANDARD">Standard EU Accounting (Free)</option>
+              <option value="DATEV">DATEV Bank Import DE (PRO)</option>
+              <option value="DATEV_EXTF">DATEV Buchungsstapel EXTF v700 SKR03 (PRO)</option>
+              <option value="LEXOFFICE">Lexoffice / SevDesk DE (PRO)</option>
+              <option value="RIVILE">Rivile / Finvalda LT (PRO)</option>
+              <option value="CUSTOM">Custom Column Order (PRO)</option>
+            </select>
+          </div>
+          <div class="toolbar-group">
+            <button id="btn-download-xlsx" type="button" class="btn-primary" disabled>Download Excel (.xlsx)</button>
+            <button id="btn-download-csv" type="button" disabled>Download CSV (.csv)</button>
+            <button id="btn-download-pdf" type="button" disabled>Download A4 PDF (.pdf)</button>
+          </div>
+        </div>
+
+        <div id="custom-cols-panel" class="custom-cols-panel">
+          <strong>Custom Export Columns (saved locally in browser):</strong>
+          <div id="col-checkboxes" class="col-checkboxes"></div>
+        </div>
+
+        <div id="status-banner" class="status-banner" role="status"></div>
+      </div>
+
+      <section id="results-section" class="results-section card">
+        <div id="summary-cards" class="summary-cards"></div>
+
+        <div id="pro-upsell-strip" class="pro-upsell-strip is-hidden">
+          <span id="pro-upsell-text">Need multi-file batch (.zip up to 250 files) or DATEV EXTF / Lexoffice / Rivile presets? Unlock Lifetime PRO for EUR 24 one-time.</span>
+          <div class="pro-upsell-actions">
+            <a id="pro-upsell-buy" class="btn-link btn-primary" href="https://payhip.com/b/4bdcu" target="_blank" rel="noopener noreferrer">Get Lifetime PRO Key (EUR 24)</a>
+            <button id="pro-upsell-have-key" type="button" class="btn-pro">Enter License Key</button>
+          </div>
+        </div>
+
+        <div id="statement-results-block">
+          <h3>Statement Control Balance Summary</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Statement ID</th>
+                  <th>Schema</th>
+                  <th>Account IBAN</th>
+                  <th>Opening</th>
+                  <th>Credits</th>
+                  <th>Debits</th>
+                  <th>Closing</th>
+                  <th>Reconciled</th>
+                </tr>
+              </thead>
+              <tbody id="summary-tbody"></tbody>
+            </table>
+          </div>
+
+          <h3>Booked Transactions Preview (First 200 Rows)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Type</th>
+                  <th>Amount</th>
+                  <th>Counterparty</th>
+                  <th>Counterparty IBAN</th>
+                  <th>Reference / EndToEndId</th>
+                  <th>Remittance Purpose</th>
+                </tr>
+              </thead>
+              <tbody id="tx-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="invoice-results-block" class="is-hidden">
+          <h3>EU E-Invoice Register &amp; EN 16931 Validation</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Invoice #</th>
+                  <th>Standard</th>
+                  <th>Issue Date</th>
+                  <th>Seller (VAT)</th>
+                  <th>Buyer (VAT)</th>
+                  <th>Net</th>
+                  <th>VAT</th>
+                  <th>Payable</th>
+                  <th>EN 16931</th>
+                </tr>
+              </thead>
+              <tbody id="inv-register-tbody"></tbody>
+            </table>
+          </div>
+
+          <h3>E-Invoice Line Items Preview</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Invoice #</th>
+                  <th>Line</th>
+                  <th>Description</th>
+                  <th>Qty</th>
+                  <th>Unit Price</th>
+                  <th>VAT %</th>
+                  <th>Line Net</th>
+                </tr>
+              </thead>
+              <tbody id="inv-lines-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section aria-label="Technische Spezifikation: CAMT.053 in Excel, DATEV &amp; CSV">
+      <div class="info-grid">
+        <article class="info-card"><h2>Vollstaendige ISO 20022 XML-Extraktion</h2><p>Liest BkToCstmrStmt, Stmt, OPBD/PRCD- und CLBD-Salden, gebuchte Ntry-Positionen sowie NtryDtls/TxDtls inkl. EndToEndId, strukturierter Referenz und Verwendungszweck (RmtInf/Ustrd).</p></article><article class="info-card"><h2>BigInt-Cent-Pruefung &amp; Formel-Schutz</h2><p>Rechnet alle Betraege vor der Summierung in exakte BigInt-Cent um (OPBD + Haben - Soll -&gt; CLBD) ohne Rundungsfehler. Schuetzt CSV- und XLSX-Zellen vor Formel-Injektion bei fuehrenden =, +, -, @ Zeichen.</p></article><article class="info-card"><h2>DATEV EXTF v700, Lexoffice &amp; XLSX Export</h2><p>Erzeugt Semikolon-getrennte CSV-Dateien mit Komma-Dezimalformat fuer DATEV Bank, DATEV Buchungsstapel EXTF v700 (SKR03), Lexoffice/SevDesk sowie strukturierte XLSX-Arbeitsmappen.</p></article>
+      </div>
+    </section>
+
+    <section class="sample-downloads" aria-label="Synthetische CAMT.053-Testdateien herunterladen">
+      <h2>Synthetische CAMT.053-Testdateien herunterladen</h2>
+      <div class="sample-link-list">
+        <a href="../samples/sample-sepa-camt053-v08.xml" download="sample-sepa-camt053-v08.xml">sample-sepa-camt053-v08.xml</a><a href="../samples/sample-sepa-camt053-v02.xml" download="sample-sepa-camt053-v02.xml">sample-sepa-camt053-v02.xml</a><a href="../samples/sample-sepa-mt940.sta" download="sample-sepa-mt940.sta">sample-sepa-mt940.sta</a><a href="../samples/sample-xrechnung-peppol-ubl.xml" download="sample-xrechnung-peppol-ubl.xml">sample-xrechnung-peppol-ubl.xml</a><a href="../samples/sample-zugferd-facturx-cii.xml" download="sample-zugferd-facturx-cii.xml">sample-zugferd-facturx-cii.xml</a><a href="../samples/sample-ksef-fa2-invoice.xml" download="sample-ksef-fa2-invoice.xml">sample-ksef-fa2-invoice.xml</a><a href="../samples/sample-bank-ofx1-sgml.ofx" download="sample-bank-ofx1-sgml.ofx">sample-bank-ofx1-sgml.ofx</a><a href="../samples/sample-card-ofx2.qfx" download="sample-card-ofx2.qfx">sample-card-ofx2.qfx</a><a href="../samples/sample-ledger-bank.qif" download="sample-ledger-bank.qif">sample-ledger-bank.qif</a>
+      </div>
+    </section>
+
+    <section class="faq-section" aria-label="Haeufige Fragen zu CAMT.053 in CSV &amp; Excel">
+      <h2>Haeufige Fragen zu CAMT.053 in CSV &amp; Excel</h2>
+      <details class="faq-item" open><summary>Werden meine Kontoauszuege auf einen Server hochgeladen?</summary><p>Nein. Die Verarbeitung laeuft vollstaendig lokal im Browser mit aktiver CSP-Regel connect-src 'none'. Es finden keinerlei Server-Uploads oder Netzwerkanfragen statt.</p></details><details class="faq-item"><summary>Welche CAMT.053-Versionen und Pruefregeln werden unterstuetzt?</summary><p>Unterstuetzt camt.053.001.02 und camt.053.001.08. Die BigInt-Saldenpruefung kontrolliert exakt, ob Anfangssaldo plus alle gebuchten Ntry-Umsaetze den Schlusssaldo CLBD ergeben.</p></details><details class="faq-item"><summary>Was unterscheidet die Gratis-Version von EUR 24 Lifetime Batch PRO?</summary><p>Die kostenlose Version konvertiert 1 Datei pro Durchlauf inkl. voller Saldenpruefung. EUR 24 Lifetime Batch PRO (Einmalzahlung) verarbeitet bis zu 250 Dateien oder .zip-Archive gleichzeitig und schaltet DATEV EXTF v700 sowie Lexoffice frei.</p></details>
+    </section>
+
+    <nav class="seo-links" aria-label="Supported bank statement and e-invoice converters">
+      <a href="../">All-in-One Converter</a><a href="../camt-053-to-excel/">Convert CAMT.053 XML Bank Statements to Excel &amp; CSV Locally</a><a href="../camt-053-in-csv-konvertieren/">CAMT.053 XML Kontoauszug lokal in Excel, DATEV &amp; CSV umwandeln</a><a href="../mt940-to-excel/">Convert SWIFT MT940 (.sta) Statements to Excel &amp; CSV Locally</a><a href="../xrechnung-viewer-to-pdf-excel/">XRechnung &amp; ZUGFeRD lokal im Browser pruefen und in PDF / Excel umwandeln</a><a href="../peppol-ubl-xml-to-pdf-excel/">Convert Peppol &amp; UBL 2.1 XML E-Invoices to Readable PDF &amp; Excel Locally</a><a href="../zugferd-factur-x-xml-extractor/">Validate ZUGFeRD &amp; Factur-X Invoices and Export to Excel / PDF Offline</a><a href="../camt-053-banko-israsas-i-excel/">CAMT.053 XML banko israsu konverteris i Excel ir CSV (100% narsykleje)</a><a href="../ksef-xml-wizualizacja-pdf-excel/">Konwerter i Wizualizacja KSeF XML do PDF oraz Excel (100% Offline w Przegladarce)</a><a href="../factur-x-xml-pdf-convertisseur-excel/">Valider et Convertir Factur-X (PDF/XML) et Peppol vers Excel Localement</a><a href="../mt940-sta-in-datev-csv-excel/">MT940 (.sta) Kontoauszug lokal in DATEV CSV &amp; Excel konvertieren</a><a href="../ofx-qfx-qif-to-excel/">Convert OFX, QFX &amp; QIF Bank Statements to Excel, CSV &amp; PDF Locally</a><a href="../ofx-to-excel-converter/">Convert OFX Bank &amp; Card Statements to Excel (.xlsx), CSV &amp; PDF Locally</a><a href="../qfx-to-xlsx-offline/">Convert QFX Bank &amp; Credit Card Downloads to XLSX, CSV &amp; PDF Offline</a><a href="../qif-to-csv-converter/">Convert QIF Ledger Files (.qif) to CSV, Excel &amp; A4 PDF Locally</a>
+    </nav>
+    <footer class="disclaimer">
+      Technical data format conversion and mathematical control-balance / EN 16931 check only. Does not replace statutory accounting, tax, or legal audit. Published by Silent Software - Contact: <a href="mailto:silentstudiopress@gmail.com">silentstudiopress@gmail.com</a>.
+    </footer>
+  </div>
+  <script type="module" src="../assets/web/app.mjs"></script>
+</body>
+</html>

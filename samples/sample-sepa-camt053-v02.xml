@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.053.001.02">
+  <BkToCstmrStmt>
+    <GrpHdr>
+      <MsgId>MSG-2026-12-00021</MsgId>
+      <CreDtTm>2026-12-13T18:00:00Z</CreDtTm>
+    </GrpHdr>
+    <Stmt>
+      <Id>STMT-2026-12-V02</Id>
+      <LglSeqNb>45</LglSeqNb>
+      <Acct>
+        <Id><IBAN>LT121000011101001000</IBAN></Id>
+        <Ccy>EUR</Ccy>
+      </Acct>
+      <Bal>
+        <Tp><CdOrPrtry><Cd>PRCD</Cd></CdOrPrtry></Tp>
+        <Amt Ccy="EUR">3100.50</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Dt><Dt>2026-12-01</Dt></Dt>
+      </Bal>
+      <Bal>
+        <Tp><CdOrPrtry><Cd>CLBD</Cd></CdOrPrtry></Tp>
+        <Amt Ccy="EUR">3920.40</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Dt><Dt>2026-12-12</Dt></Dt>
+      </Bal>
+      <Ntry>
+        <Amt Ccy="EUR">950.00</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-05</Dt></BookgDt>
+        <ValDt><Dt>2026-12-05</Dt></ValDt>
+        <AcctSvcrRef>LT-REF-501</AcctSvcrRef>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>E2E-LT-881</EndToEndId></Refs>
+            <AmtDtls><TxAmt><Amt Ccy="EUR">950.00</Amt></TxAmt></AmtDtls>
+            <RltdPties>
+              <Dbtr><Nm>UAB Siaures Prekyba</Nm></Dbtr>
+              <DbtrAcct><Id><IBAN>NL91ABNA0417164300</IBAN></Id></DbtrAcct>
+            </RltdPties>
+            <RmtInf><Ustrd>Saskaita Nr. SP-2026-19</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+      <Ntry>
+        <Amt Ccy="EUR">130.10</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+        <Sts>BOOK</Sts>
+        <BookgDt><Dt>2026-12-10</Dt></BookgDt>
+        <ValDt><Dt>2026-12-10</Dt></ValDt>
+        <AcctSvcrRef>LT-REF-502</AcctSvcrRef>
+        <NtryDtls>
+          <TxDtls>
+            <Refs><EndToEndId>NOTPROVIDED</EndToEndId></Refs>
+            <RltdPties>
+              <Cdtr><Nm>Baltic Fiber Networks UAB</Nm></Cdtr>
+            </RltdPties>
+            <RmtInf><Ustrd>Telekomunikaciju paslaugos</Ustrd></RmtInf>
+          </TxDtls>
+        </NtryDtls>
+      </Ntry>
+    </Stmt>
+  </BkToCstmrStmt>
+</Document>

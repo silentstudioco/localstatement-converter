@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Faktura>
+  <Naglowek><KodFormularza kodSystemowy="FA (2)">FA</KodFormularza></Naglowek>
+  <Podmiot1>
+    <DaneIdentyfikacyjne><NIP>5261040828</NIP><Nazwa>Vistula Cloud Systems Sp. z o.o.</Nazwa></DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>ul. Prosta 24</AdresL1><AdresL2>00-850 Warszawa</AdresL2></Adres>
+  </Podmiot1>
+  <Podmiot2>
+    <DaneIdentyfikacyjne><NIP>7811897334</NIP><Nazwa>Baltic Logistics Polska S.A.</Nazwa></DaneIdentyfikacyjne>
+    <Adres><KodKraju>PL</KodKraju><AdresL1>ul. Towarowa 12</AdresL1><AdresL2>61-896 Poznan</AdresL2></Adres>
+  </Podmiot2>
+  <Fa>
+    <KodWaluty>PLN</KodWaluty>
+    <P_1>2026-12-14</P_1>
+    <P_2>FV/KSEF/2026/12/108</P_2>
+    <RodzajFaktury>VAT</RodzajFaktury>
+    <P_13_1>2400.00</P_13_1>
+    <P_14_1>552.00</P_14_1>
+    <P_15>2952.00</P_15>
+    <FaWiersz>
+      <NrWierszaFa>1</NrWierszaFa>
+      <P_7>Audyt bezpieczenstwa i integracja KSeF API</P_7>
+      <P_8A>HUR</P_8A>
+      <P_8B>8</P_8B>
+      <P_9A>300.00</P_9A>
+      <P_11>2400.00</P_11>
+      <P_12>23</P_12>
+    </FaWiersz>
+  </Fa>
+</Faktura>

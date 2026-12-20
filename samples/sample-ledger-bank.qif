@@ -1,0 +1,25 @@
+!Account
+NDE89370400440532013000
+TBank
+$6050.60
+^
+!Type:Bank
+D2026-12-01
+T5000.00
+POpening Balance
+L[DE89370400440532013000]
+^
+D2026-12-06
+T1240.50
+NDEP-771
+PAtelier Nord SARL
+MConsulting retainer December
+LRevenue:Consulting
+^
+D2026-12-12
+T-189.90
+NPOS-442
+PEuroRail Business Travel
+MTrain ticket Frankfurt-Koeln
+LTravel:Rail
+^

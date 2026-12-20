@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>Convertisseur Factur-X &amp; Peppol XML / PDF vers Excel (.xlsx) - 100% Local</title>
+  <meta name="description" content="Verifiez vos factures electroniques Factur-X (PDF/A-3 hybride ou CII XML) et Peppol UBL selon la norme EN 16931 et exportez-les en Excel (.xlsx) ou PDF lisible sans aucun envoi cloud.">
+  <link rel="canonical" href="https://silentstudioco.github.io/localstatement-converter/factur-x-xml-pdf-convertisseur-excel/">
+  <link rel="alternate" hreflang="x-default" href="https://silentstudioco.github.io/localstatement-converter/">
+  <link rel="alternate" hreflang="en" href="https://silentstudioco.github.io/localstatement-converter/">
+  <link rel="alternate" hreflang="de" href="https://silentstudioco.github.io/localstatement-converter/camt-053-in-csv-konvertieren/">
+  <link rel="alternate" hreflang="lt" href="https://silentstudioco.github.io/localstatement-converter/camt-053-banko-israsas-i-excel/">
+  <link rel="alternate" hreflang="pl" href="https://silentstudioco.github.io/localstatement-converter/ksef-xml-wizualizacja-pdf-excel/">
+  <link rel="alternate" hreflang="fr" href="https://silentstudioco.github.io/localstatement-converter/factur-x-xml-pdf-convertisseur-excel/">
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/web/icon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../assets/web/icon-180.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LocalStatement &amp; E-Invoice Converter">
+  <meta property="og:title" content="Convertisseur Factur-X &amp; Peppol XML / PDF vers Excel (.xlsx) - 100% Local">
+  <meta property="og:description" content="Verifiez vos factures electroniques Factur-X (PDF/A-3 hybride ou CII XML) et Peppol UBL selon la norme EN 16931 et exportez-les en Excel (.xlsx) ou PDF lisible sans aucun envoi cloud.">
+  <meta property="og:url" content="https://silentstudioco.github.io/localstatement-converter/factur-x-xml-pdf-convertisseur-excel/">
+  <meta property="og:image" content="https://silentstudioco.github.io/localstatement-converter/assets/web/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Convertisseur Factur-X &amp; Peppol XML / PDF vers Excel (.xlsx) - 100% Local">
+  <meta name="twitter:description" content="Verifiez vos factures electroniques Factur-X (PDF/A-3 hybride ou CII XML) et Peppol UBL selon la norme EN 16931 et exportez-les en Excel (.xlsx) ou PDF lisible sans aucun envoi cloud.">
+  <meta name="twitter:image" content="https://silentstudioco.github.io/localstatement-converter/assets/web/og-cover.png">
+  <link rel="stylesheet" href="../assets/web/styles.css">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebApplication","name":"Convertisseur Factur-X & Peppol XML / PDF vers Excel (.xlsx) - 100% Local","url":"https://silentstudioco.github.io/localstatement-converter/factur-x-xml-pdf-convertisseur-excel/","inLanguage":"fr","image":"https://silentstudioco.github.io/localstatement-converter/assets/web/og-cover.png","description":"Verifiez vos factures electroniques Factur-X (PDF/A-3 hybride ou CII XML) et Peppol UBL selon la norme EN 16931 et exportez-les en Excel (.xlsx) ou PDF lisible sans aucun envoi cloud.","applicationCategory":"BusinessApplication","operatingSystem":"All (100% In-Browser Web Worker)","featureList":["ISO 20022 CAMT.053.001.02 & 001.08 to Excel (.xlsx) and CSV","SWIFT MT940 (.sta), OFX 1.x SGML / OFX 2.x XML (.ofx/.qfx), and QIF (.qif) bank & card statements","EN 16931 XRechnung, Peppol BIS 3.0 UBL 2.1, ZUGFeRD / Factur-X PDF/A-3 & Polish KSeF FA(2)/FA(3)","Exact BigInt cent and micro-unit reconciliation with CSV/XLSX formula-injection shield","DATEV Buchungsstapel EXTF v700 (SKR03), Lexoffice, and Rivile / Finvalda presets"],"author":{"@type":"Organization","name":"Silent Software","email":"silentstudiopress@gmail.com"},"offers":[{"@type":"Offer","name":"Free Single-File Converter","price":"0.00","priceCurrency":"EUR"},{"@type":"Offer","name":"Lifetime Batch PRO Key (Up to 250 files, ZIP & DATEV/Lexoffice/Rivile)","price":"24","priceCurrency":"EUR","url":"https://payhip.com/b/4bdcu"}]},{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Mes factures Factur-X ou Peppol sont-elles envoyees vers un serveur?","acceptedAnswer":{"@type":"Answer","text":"Jamais. Le traitement s effectue 100% dans votre navigateur avec CSP connect-src 'none', assurant zero envoi serveur et aucune requete reseau externe."}},{"@type":"Question","name":"Quels profils Factur-X et controles mathematiques sont pris en charge?","acceptedAnswer":{"@type":"Answer","text":"Les factures Factur-X / ZUGFeRD 2.x (PDF/A-3 ou XML CII) et Peppol BIS 3.0 UBL sont prises en charge avec verification exacte BigInt des regles EN 16931 BR-CO-10..17."}},{"@type":"Question","name":"Quelle est la difference entre le mode gratuit et EUR 24 Lifetime Batch PRO?","acceptedAnswer":{"@type":"Answer","text":"Le mode gratuit convertit 1 fichier par operation. La cle a vie Batch PRO (EUR 24 paiement unique) debloque le traitement par lot jusqu a 250 fichiers ou archives .zip ainsi que les modeles personnalises."}}]}]</script>
+</head>
+<body data-default-sample="zugferd_cii">
+  <div class="container">
+    <header class="topbar">
+      <div class="toolbar-group">
+        <a class="brand" href="../">LocalStatement &amp; E-Invoice Converter</a>
+        <span class="privacy-pill">100% Local In-Browser - Zero Server Uploads</span>
+        <span id="pro-pill" class="pro-pill">PRO UNLOCKED</span>
+      </div>
+      <div class="topbar-controls">
+        <select id="lang-select" aria-label="Interface language">
+          <option value="en">EN</option>
+          <option value="de">DE</option>
+          <option value="lt">LT</option>
+          <option value="pl">PL</option>
+          <option value="fr">FR</option>
+        </select>
+        <button id="btn-pro-toggle" type="button" class="btn-pro">Batch PRO License</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h1>Valider et Convertir Factur-X (PDF/XML) et Peppol vers Excel Localement</h1>
+      <p>Verifiez vos factures electroniques Factur-X (PDF/A-3 hybride ou CII XML) et Peppol UBL selon la norme EN 16931 et exportez-les en Excel (.xlsx) ou PDF lisible sans aucun envoi cloud.</p>
+    </section>
+
+
+    <section id="pro-drawer" class="pro-drawer" aria-label="PRO license activation">
+      <strong id="pro-drawer-title">Unlock Batch PRO (Lifetime Key - EUR 24 one-time)</strong>
+      <p id="pro-drawer-desc">Convert up to 250 CAMT.053 / MT940 statements or XRechnung / Peppol / ZUGFeRD e-invoices (including multi-month .zip archives) into one reconciled Excel (.xlsx) workbook + unlock DATEV EXTF v700, Lexoffice, Rivile, and custom column presets. Verified 100% locally via offline WebCrypto signature.</p>
+      <div class="toolbar-group">
+        <a id="pro-checkout-link" class="btn-link btn-primary" href="https://payhip.com/b/4bdcu" target="_blank" rel="noopener noreferrer">Get Lifetime PRO Key (EUR 24)</a>
+      </div>
+      <form id="pro-form" class="pro-form">
+        <input id="pro-key-input" type="text" placeholder="SILENTP1...." autocomplete="off" aria-label="PRO license key">
+        <button id="pro-verify-btn" type="submit">Verify License</button>
+      </form>
+      <div id="pro-status-text" class="disclaimer"></div>
+    </section>
+
+    <main class="workspace-grid">
+      <div class="card">
+        <div id="dropzone" class="dropzone">
+          <p id="drop-prompt">Drop CAMT.053 / MT940 / OFX / QIF Statements, XRechnung / Peppol / ZUGFeRD E-Invoices (.xml, .pdf, .sta, .ofx, .qfx, .qif), or PRO Batch (.zip)</p>
+          <input id="file-input" type="file" multiple accept=".xml,.sta,.mt940,.940,.ofx,.qfx,.qif,.txt,.pdf,.zip">
+          <button id="btn-select-files" type="button" class="btn-primary">Select Statement or E-Invoice File(s)</button>
+          <div class="sample-bar">
+            <span id="try-sample-label">Or test instantly in-browser:</span>
+            <button type="button" data-sample="camt053_v08">CAMT.053.001.08</button>
+            <button type="button" data-sample="camt053_v02">CAMT.053.001.02</button>
+            <button type="button" data-sample="mt940_sepa">SWIFT MT940 (.sta)</button>
+            <button type="button" data-sample="ofx_sgml">OFX Bank (.ofx)</button>
+            <button type="button" data-sample="qfx_xml">QFX Card (.qfx)</button>
+            <button type="button" data-sample="qif_bank">QIF Ledger (.qif)</button>
+            <button type="button" data-sample="xrechnung_ubl">XRechnung / Peppol UBL</button>
+            <button type="button" data-sample="zugferd_cii">ZUGFeRD / Factur-X CII</button>
+            <button type="button" data-sample="ksef_fa2">Polish KSeF FA(2)</button>
+          </div>
+        </div>
+
+        <div class="toolbar">
+          <div class="toolbar-group">
+            <label id="template-label" for="template-select">Export Preset:</label>
+            <select id="template-select">
+              <option value="STANDARD">Standard EU Accounting (Free)</option>
+              <option value="DATEV">DATEV Bank Import DE (PRO)</option>
+              <option value="DATEV_EXTF">DATEV Buchungsstapel EXTF v700 SKR03 (PRO)</option>
+              <option value="LEXOFFICE">Lexoffice / SevDesk DE (PRO)</option>
+              <option value="RIVILE">Rivile / Finvalda LT (PRO)</option>
+              <option value="CUSTOM">Custom Column Order (PRO)</option>
+            </select>
+          </div>
+          <div class="toolbar-group">
+            <button id="btn-download-xlsx" type="button" class="btn-primary" disabled>Download Excel (.xlsx)</button>
+            <button id="btn-download-csv" type="button" disabled>Download CSV (.csv)</button>
+            <button id="btn-download-pdf" type="button" disabled>Download A4 PDF (.pdf)</button>
+          </div>
+        </div>
+
+        <div id="custom-cols-panel" class="custom-cols-panel">
+          <strong>Custom Export Columns (saved locally in browser):</strong>
+          <div id="col-checkboxes" class="col-checkboxes"></div>
+        </div>
+
+        <div id="status-banner" class="status-banner" role="status"></div>
+      </div>
+
+      <section id="results-section" class="results-section card">
+        <div id="summary-cards" class="summary-cards"></div>
+
+        <div id="pro-upsell-strip" class="pro-upsell-strip is-hidden">
+          <span id="pro-upsell-text">Need multi-file batch (.zip up to 250 files) or DATEV EXTF / Lexoffice / Rivile presets? Unlock Lifetime PRO for EUR 24 one-time.</span>
+          <div class="pro-upsell-actions">
+            <a id="pro-upsell-buy" class="btn-link btn-primary" href="https://payhip.com/b/4bdcu" target="_blank" rel="noopener noreferrer">Get Lifetime PRO Key (EUR 24)</a>
+            <button id="pro-upsell-have-key" type="button" class="btn-pro">Enter License Key</button>
+          </div>
+        </div>
+
+        <div id="statement-results-block">
+          <h3>Statement Control Balance Summary</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Statement ID</th>
+                  <th>Schema</th>
+                  <th>Account IBAN</th>
+                  <th>Opening</th>
+                  <th>Credits</th>
+                  <th>Debits</th>
+                  <th>Closing</th>
+                  <th>Reconciled</th>
+                </tr>
+              </thead>
+              <tbody id="summary-tbody"></tbody>
+            </table>
+          </div>
+
+          <h3>Booked Transactions Preview (First 200 Rows)</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Type</th>
+                  <th>Amount</th>
+                  <th>Counterparty</th>
+                  <th>Counterparty IBAN</th>
+                  <th>Reference / EndToEndId</th>
+                  <th>Remittance Purpose</th>
+                </tr>
+              </thead>
+              <tbody id="tx-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="invoice-results-block" class="is-hidden">
+          <h3>EU E-Invoice Register &amp; EN 16931 Validation</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Invoice #</th>
+                  <th>Standard</th>
+                  <th>Issue Date</th>
+                  <th>Seller (VAT)</th>
+                  <th>Buyer (VAT)</th>
+                  <th>Net</th>
+                  <th>VAT</th>
+                  <th>Payable</th>
+                  <th>EN 16931</th>
+                </tr>
+              </thead>
+              <tbody id="inv-register-tbody"></tbody>
+            </table>
+          </div>
+
+          <h3>E-Invoice Line Items Preview</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Invoice #</th>
+                  <th>Line</th>
+                  <th>Description</th>
+                  <th>Qty</th>
+                  <th>Unit Price</th>
+                  <th>VAT %</th>
+                  <th>Line Net</th>
+                </tr>
+              </thead>
+              <tbody id="inv-lines-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section aria-label="Specification Factur-X PDF/A-3 &amp; Peppol -&gt; Excel &amp; PDF">
+      <div class="info-grid">
+        <article class="info-card"><h2>Extraction PDF/A-3 factur-x.xml &amp; Balises CII / UBL</h2><p>Extrait le flux embarque factur-x.xml depuis les PDF/A-3 hybrides et analyse la syntaxe UN/CEFACT CII ainsi que Peppol UBL 2.1 (vendeur, acheteur, N TVA, IBAN, lignes et echeances).</p></article><article class="info-card"><h2>Verification BigInt EN 16931 &amp; Bouclier Anti-Formules</h2><p>Controle les totaux HT, TVA et TTC en micro-unites entieres BigInt selon les regles EN 16931 BR-CO-10..17. Neutralise les caracteres =, +, -, @ en debut de cellule dans les exports Excel et CSV.</p></article><article class="info-card"><h2>Exports XLSX Multi-Onglets &amp; Rendu PDF A4</h2><p>Genere instantanement un registre d achats/ventes Excel (.xlsx), un export CSV propre et un PDF A4 lisible directement dans la memoire locale du navigateur.</p></article>
+      </div>
+    </section>
+
+    <section class="sample-downloads" aria-label="Fichiers de test synthetiques Factur-X &amp; Peppol">
+      <h2>Fichiers de test synthetiques Factur-X &amp; Peppol</h2>
+      <div class="sample-link-list">
+        <a href="../samples/sample-sepa-camt053-v08.xml" download="sample-sepa-camt053-v08.xml">sample-sepa-camt053-v08.xml</a><a href="../samples/sample-sepa-camt053-v02.xml" download="sample-sepa-camt053-v02.xml">sample-sepa-camt053-v02.xml</a><a href="../samples/sample-sepa-mt940.sta" download="sample-sepa-mt940.sta">sample-sepa-mt940.sta</a><a href="../samples/sample-xrechnung-peppol-ubl.xml" download="sample-xrechnung-peppol-ubl.xml">sample-xrechnung-peppol-ubl.xml</a><a href="../samples/sample-zugferd-facturx-cii.xml" download="sample-zugferd-facturx-cii.xml">sample-zugferd-facturx-cii.xml</a><a href="../samples/sample-ksef-fa2-invoice.xml" download="sample-ksef-fa2-invoice.xml">sample-ksef-fa2-invoice.xml</a><a href="../samples/sample-bank-ofx1-sgml.ofx" download="sample-bank-ofx1-sgml.ofx">sample-bank-ofx1-sgml.ofx</a><a href="../samples/sample-card-ofx2.qfx" download="sample-card-ofx2.qfx">sample-card-ofx2.qfx</a><a href="../samples/sample-ledger-bank.qif" download="sample-ledger-bank.qif">sample-ledger-bank.qif</a>
+      </div>
+    </section>
+
+    <section class="faq-section" aria-label="Questions frequentes - Factur-X vers Excel">
+      <h2>Questions frequentes - Factur-X vers Excel</h2>
+      <details class="faq-item" open><summary>Mes factures Factur-X ou Peppol sont-elles envoyees vers un serveur?</summary><p>Jamais. Le traitement s effectue 100% dans votre navigateur avec CSP connect-src 'none', assurant zero envoi serveur et aucune requete reseau externe.</p></details><details class="faq-item"><summary>Quels profils Factur-X et controles mathematiques sont pris en charge?</summary><p>Les factures Factur-X / ZUGFeRD 2.x (PDF/A-3 ou XML CII) et Peppol BIS 3.0 UBL sont prises en charge avec verification exacte BigInt des regles EN 16931 BR-CO-10..17.</p></details><details class="faq-item"><summary>Quelle est la difference entre le mode gratuit et EUR 24 Lifetime Batch PRO?</summary><p>Le mode gratuit convertit 1 fichier par operation. La cle a vie Batch PRO (EUR 24 paiement unique) debloque le traitement par lot jusqu a 250 fichiers ou archives .zip ainsi que les modeles personnalises.</p></details>
+    </section>
+
+    <nav class="seo-links" aria-label="Supported bank statement and e-invoice converters">
+      <a href="../">All-in-One Converter</a><a href="../camt-053-to-excel/">Convert CAMT.053 XML Bank Statements to Excel &amp; CSV Locally</a><a href="../camt-053-in-csv-konvertieren/">CAMT.053 XML Kontoauszug lokal in Excel, DATEV &amp; CSV umwandeln</a><a href="../mt940-to-excel/">Convert SWIFT MT940 (.sta) Statements to Excel &amp; CSV Locally</a><a href="../xrechnung-viewer-to-pdf-excel/">XRechnung &amp; ZUGFeRD lokal im Browser pruefen und in PDF / Excel umwandeln</a><a href="../peppol-ubl-xml-to-pdf-excel/">Convert Peppol &amp; UBL 2.1 XML E-Invoices to Readable PDF &amp; Excel Locally</a><a href="../zugferd-factur-x-xml-extractor/">Validate ZUGFeRD &amp; Factur-X Invoices and Export to Excel / PDF Offline</a><a href="../camt-053-banko-israsas-i-excel/">CAMT.053 XML banko israsu konverteris i Excel ir CSV (100% narsykleje)</a><a href="../ksef-xml-wizualizacja-pdf-excel/">Konwerter i Wizualizacja KSeF XML do PDF oraz Excel (100% Offline w Przegladarce)</a><a href="../factur-x-xml-pdf-convertisseur-excel/">Valider et Convertir Factur-X (PDF/XML) et Peppol vers Excel Localement</a><a href="../mt940-sta-in-datev-csv-excel/">MT940 (.sta) Kontoauszug lokal in DATEV CSV &amp; Excel konvertieren</a><a href="../ofx-qfx-qif-to-excel/">Convert OFX, QFX &amp; QIF Bank Statements to Excel, CSV &amp; PDF Locally</a><a href="../ofx-to-excel-converter/">Convert OFX Bank &amp; Card Statements to Excel (.xlsx), CSV &amp; PDF Locally</a><a href="../qfx-to-xlsx-offline/">Convert QFX Bank &amp; Credit Card Downloads to XLSX, CSV &amp; PDF Offline</a><a href="../qif-to-csv-converter/">Convert QIF Ledger Files (.qif) to CSV, Excel &amp; A4 PDF Locally</a>
+    </nav>
+    <footer class="disclaimer">
+      Technical data format conversion and mathematical control-balance / EN 16931 check only. Does not replace statutory accounting, tax, or legal audit. Published by Silent Software - Contact: <a href="mailto:silentstudiopress@gmail.com">silentstudiopress@gmail.com</a>.
+    </footer>
+  </div>
+  <script type="module" src="../assets/web/app.mjs"></script>
+</body>
+</html>
