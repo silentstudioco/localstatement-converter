@@ -1,10 +1,10 @@
 # LocalStatement & E-Invoice Converter
 
-100% Local In-Browser EU Bank Statement (CAMT.053, SWIFT MT940) and EN 16931 Electronic Invoice (XRechnung, Peppol BIS 3.0, UBL 2.1, UN/CEFACT CII, ZUGFeRD / Factur-X PDF/A-3, Polish KSeF FA(2)/FA(3)) Converter.
+100% Local In-Browser EU Bank Statement (CAMT.053, SWIFT MT940, OFX/QFX, QIF) and EN 16931 Electronic Invoice (XRechnung, Peppol BIS 3.0, UBL 2.1, UN/CEFACT CII, ZUGFeRD / Factur-X PDF/A-3, Polish KSeF FA(2)/FA(3)) Converter.
 
 - Live In-Browser Web App: https://silentstudioco.github.io/localstatement-converter/
 - Zero Server Uploads: Dedicated Web Worker execution with strict CSP (connect-src 'none'), BigInt minor-unit balance & EN 16931 math reconciliation, and CSV/XLSX formula-injection neutralization.
-- Synthetic Test Files: https://silentstudioco.github.io/localstatement-converter/samples/sample-sepa-camt053-v08.xml, https://silentstudioco.github.io/localstatement-converter/samples/sample-sepa-mt940.sta, https://silentstudioco.github.io/localstatement-converter/samples/sample-xrechnung-peppol-ubl.xml
+- Synthetic Test Files: https://silentstudioco.github.io/localstatement-converter/samples/sample-sepa-camt053-v08.xml, https://silentstudioco.github.io/localstatement-converter/samples/sample-sepa-mt940.sta, https://silentstudioco.github.io/localstatement-converter/samples/sample-bank-ofx1-sgml.ofx, https://silentstudioco.github.io/localstatement-converter/samples/sample-xrechnung-peppol-ubl.xml
 
 ## Localized Converter Tools
 - [Convert CAMT.053 XML Bank Statements to Excel & CSV Locally](https://silentstudioco.github.io/localstatement-converter/camt-053-to-excel/) (EN)
